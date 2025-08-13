@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RallyLoop — One login. Every court.</title>
+  <meta name="description" content="RallyLoop gives racquet sports players one login for every club, league, and tournament — and works with the booking systems they already use.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">RallyLoop</div>
+      <a class="cta small" href="#waitlist">Join Waitlist</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>One login. Every court.</h1>
+      <p class="sub">RallyLoop works with the booking systems clubs already use — so players sign in once and access clubs, leagues, and tournaments without extra steps.</p>
+      <div class="hero-ctas">
+        <a class="cta" id="waitlist" href="https://forms.gle/REPLACE_ME" target="_blank" rel="noopener">Join Waitlist</a>
+        <a class="cta ghost" href="mailto:ryan@rallyloop.app?subject=RallyLoop%20Demo">Request Demo</a>
+      </div>
+      <div class="device-mocks">
+        <img src="./assets/ios-mock.png" alt="iOS mockup" />
+        <img src="./assets/android-mock.png" alt="Android mockup" />
+      </div>
+      <div class="note">iOS &amp; Android apps coming soon • Web is live</div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="container">
+      <h2>How it works</h2>
+      <div class="grid3">
+        <div class="card"><div class="icon">🔐</div><h3>Login once</h3><p>Google or email — one account for all your play.</p></div>
+        <div class="card"><div class="icon">🎾</div><h3>Access everything</h3><p>Clubs, leagues, and tournaments without switching apps.</p></div>
+        <div class="card"><div class="icon">⚡</div><h3>Play faster</h3><p>No extra steps; grab a court before it’s gone.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="for-clubs">
+    <div class="container two-col">
+      <div>
+        <h2>For Clubs</h2>
+        <p class="lead">RallyLoop is not a booking system. It works with the tools you already use to make member access simple and fast.</p>
+        <ul class="ticks">
+          <li>Adds value without replacing your software</li>
+          <li>Fewer login tickets for staff</li>
+          <li>Keep your branding (white-label option)</li>
+        </ul>
+        <div class="integrations">
+          <span class="label">Trusted integrations</span>
+          <div class="logos">
+            <div class="logo">CourtReserve</div>
+            <div class="logo">Swish</div>
+            <div class="logo">DUPR</div>
+            <div class="logo more">+ More</div>
+          </div>
+        </div>
+      </div>
+      <div class="img-box">
+        <img src="./assets/club-photo.jpg" alt="Players at a club using RallyLoop">
+      </div>
+    </div>
+  </section>
+
+  <section class="founders">
+    <div class="container">
+      <div class="badge">Built by players • For players</div>
+      <div class="two-col">
+        <div>
+          <h3>Ryan Welch — Founder &amp; CEO</h3>
+          <p>Lifelong racquet sports player (USTA tennis; D3 Lacrosse All‑American at Hartwick). Built RallyLoop to remove login friction for every player.</p>
+        </div>
+        <div>
+          <h3>Mack Welch — Co‑Founder</h3>
+          <p>MLGT professional golfer and lifelong multi‑sport athlete. Brings a player‑first mindset to product decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> RallyLoop • Built in Florida</div>
+      <a href="mailto:ryan@rallyloop.app">ryan@rallyloop.app</a>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
